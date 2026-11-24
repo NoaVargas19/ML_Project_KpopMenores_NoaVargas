@@ -1,0 +1,12 @@
+scikit-learn
+scipy
+pandas
+matplotlib
+seaborn
+xgboost
+imbalanced-learn
+streamlit
+ipykernel
+nbformat
+nbconvert
+python-pptx

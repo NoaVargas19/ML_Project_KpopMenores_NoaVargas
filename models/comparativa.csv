@@ -1,0 +1,8 @@
+modelo,auc_cv,auc_entrenamiento,auc_validacion,parametros
+xgboost,0.6173822102087694,0.661045125923572,0.6801152883217575,"{'classifier__learning_rate': 0.1, 'classifier__max_depth': 2, 'classifier__n_estimators': 50, 'selectkbest__k': 8}"
+random_forest,0.6161852905474561,0.7307278011705198,0.6783385155871426,"{'classifier__max_depth': 4, 'classifier__n_estimators': 200, 'selectkbest__k': 'all'}"
+gradient_boosting,0.6281997866548632,0.6795029925054952,0.6496527216927799,"{'classifier__learning_rate': 0.05, 'classifier__max_depth': 2, 'classifier__n_estimators': 50, 'selectkbest__k': 12}"
+svm,0.631919386689272,0.6704860835253305,0.6408344774672912,"{'classifier__C': 0.1, 'classifier__kernel': 'rbf', 'selectkbest__k': 12}"
+arbol,0.6008101373671827,0.6515243902439024,0.6346157728961396,"{'classifier__max_depth': 5, 'classifier__min_samples_leaf': 30, 'selectkbest__k': 8}"
+logistica,0.6354153364567773,0.6350202589973784,0.6300930786625748,"{'classifier__C': 0.01, 'scaler': MinMaxScaler(), 'selectkbest__k': 12}"
+knn,0.6210572814460945,0.6966658721961813,0.6221076966564368,"{'classifier__n_neighbors': 51, 'scaler': StandardScaler(), 'selectkbest__k': 12}"
