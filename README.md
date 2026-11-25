@@ -124,6 +124,10 @@ KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo proba
 - `tamano_grupo` usa el historial completo del grupo, aunque el modelo final no la selecciona.
 - Las tasas cambian con el tiempo y no se conoce la situación de cada persona.
 
+## Presentaciones
+- Datos y modelo: [Google Slides](https://docs.google.com/presentation/d/1YxMUOS02NCabc9lMa3XAiomSzK8zeCPOfWOUsKbP158/edit) · [PDF](docs/ds.pdf)
+- Negocio: [Google Slides](https://docs.google.com/presentation/d/1dDWJewYWFFP-N0OmJmCGPPWFc6qApFC2bDQ9_irb1qw/edit) · [PDF](docs/negocio.pdf)
+
 ## Estructura
 - `data`: crudos, procesados, train y test.
 - `notebooks`: fuentes, limpieza y EDA, entrenamiento y evaluación, verificación de fuentes, análisis adicional, países y modelos guardados.
