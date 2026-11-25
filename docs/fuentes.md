@@ -54,3 +54,6 @@ Leídas el 25/11/2026. Son citas de contexto, no datos del modelo.
 | [The Regulatory Review, 18/4/2026](https://www.theregreview.org/2026/04/18/seminar-k-pops-global-rise-tests-labor-protections/) | Resumen de estudios sobre protección laboral. |
 
 El dato de Statista sobre edades de aprendices no se usa porque la página no se pudo leer. Las cifras de la ley provienen de prensa, no del texto legal.
+
+## Países y doble origen
+`06_Paises_DobleOrigen.ipynb` usa el país de nacimiento y la descripción de las fichas de kdapi, y las nacionalidades (P27) de Wikidata, descargadas el 25/11/2026. De 602 idols emparejados (nombre, sexo y fecha), 19 tienen varias nacionalidades. Wikidata no distingue bien las antiguas de las actuales.

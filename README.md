@@ -46,8 +46,12 @@ Once: sexo, tipo de grupo, país, año y mes de debut, sin grupo, tamaño del gr
 ## Análisis
 - Mujeres 23,9% (IC 95%: 22,3 a 25,5) y hombres 15,1% (13,6 a 16,6).
 - Nacidos en Japón 34,4% (308 idols), Corea del Sur 19,0% (ANOVA para Japón, p = 1,5e-10).
+- Otros países: Tailandia 33,3% (33), Estados Unidos 26,5% (102), China 22,6% (124), Canadá 20,0% (15), Filipinas 18,8% (16), Taiwán 18,5% (27), Hong Kong 14,3% (14), Australia 8,3% (12), Vietnam 20,0% (10), otros 17,1% (76). Con menos de 30 idols no se puede concluir.
+- Doble origen según la ficha: coreano-estadounidense 29,1% (79 idols, IC 95%: 19,0 a 39,2), coreano-japonés 35,0% (20), coreano-canadiense 22,2% (9), coreano-australiano 0% (8), coreano-chino 20,0% (5). Son muestras pequeñas y no equivale a tener dos pasaportes.
 - Historial de la empresa: Mann-Whitney, p = 9,5e-26 (1.682 idols).
 - Asociaciones, no causas. Con tantas pruebas, un p-valor cercano a 0,05 no basta.
+
+![Países](docs/img/paises.png)
 
 ![Historial de la empresa](docs/img/historial_empresa.png)
 
@@ -124,7 +128,7 @@ KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo proba
 
 ## Estructura
 - `data`: crudos, procesados, train y test.
-- `notebooks`: fuentes, limpieza y EDA, entrenamiento y evaluación, verificación de fuentes y análisis adicional.
+- `notebooks`: fuentes, limpieza y EDA, entrenamiento y evaluación, verificación de fuentes, análisis adicional y países.
 - `src`: código. `models`: modelos. `app_streamlit`: demo. `docs`: memoria, fuentes, imágenes y presentaciones.
 
 ## Ejecutar
