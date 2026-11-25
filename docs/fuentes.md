@@ -31,3 +31,26 @@
 | `company.history` (primera, hasta el año de debut) | empresa |
 | `groups` (primero, hasta el año de debut) | grupo |
 | `groups.json` | tipo y tamaño del grupo, debut del grupo |
+
+## Más comprobaciones
+El notebook `04_Verificacion_Fuentes.ipynb` repite las comprobaciones de las fichas, kpopnet y Wikidata con código, y añade una cuarta: el año de inicio de carrera de Wikidata coincide con el de debut en el 80,1% de 413 idols, y en el 86,2% con un año o menos de diferencia. El inicio de carrera puede ser anterior al debut oficial.
+
+| Fuente | Para qué | Enlace |
+|---|---|---|
+| Banco Mundial (población 0-14, paro juvenil, PIB, internet) | Prueba de variables extra | https://data.worldbank.org/country/korea-rep |
+
+## Contexto (leyes, prensa y estudios)
+Leídas el 25/11/2026. Son citas de contexto, no datos del modelo.
+
+| Fuente | Qué aporta |
+|---|---|
+| [The Korea Times, 22/10/2026](https://www.koreatimes.co.kr/entertainment/k-pop/20261022/cover-story-kids-on-stage-how-young-is-too-young-to-debut-in-k-pop) | Menores de 15: 35 horas semanales y sin trabajo de 22:00 a 6:00. No hay sanción directa por incumplir las horas; multa de hasta 10 millones de wones por no corregir. |
+| [Soompi, 9/7/2014](https://www.soompi.com/article/627343wpp/agencies-react-to-new-35-hour-work-week-law-for-child-entertainers) | Entrada en vigor del límite de 35 horas (29/7/2014), 40 para mayores de 15. |
+| [Asia Business Daily, 1/8/2025](https://view.asiae.co.kr/en/article/2025073119340323449) | Responsable de protección de jóvenes obligatorio desde agosto de 2025. |
+| [The Kyunghyang Shinmun, 30/9/2026](https://www.khan.co.kr/en/article/202609302306017/) | 16 exaprendices: 15,9 años de media al empezar (muestra pequeña). |
+| [The Korea Times, 1/12/2025](https://www.koreatimes.co.kr/entertainment/k-pop/20251201/why-teen-k-pop-trainee-numbers-are-dropping-despite-greater-investment) | 1.170 aprendices en 2022 frente a 1.895 en 2020 (KOCCA). |
+| [New Straits Times, 17/8/2026](https://www.nst.com.my/amp/lifestyle/groove/2026/08/1513161/showbiz-beyond-bts-why-82pct-k-pop-groups-disband-within-decade) | Estudio de 1.182 grupos: el 18% llega a 10 años. |
+| [An, Chairin (2025)](https://scholarworks.sookmyung.ac.kr/item/ea7475bc-b89a-4082-bf07-dadacd1936a3) | Artículo académico sobre la falta de protección laboral de los idols. DOI 10.1080/10632921.2025.2504979 |
+| [The Regulatory Review, 18/4/2026](https://www.theregreview.org/2026/04/18/seminar-k-pops-global-rise-tests-labor-protections/) | Resumen de estudios sobre protección laboral. |
+
+El dato de Statista sobre edades de aprendices no se usa porque la página no se pudo leer. Las cifras de la ley provienen de prensa, no del texto legal.

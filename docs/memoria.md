@@ -52,3 +52,6 @@ La app ordena los casos y avisa. Una persona revisa siempre. No se calcula ROI p
 
 ## 9. Limitaciones y siguientes pasos
 Fechas con errores, vacíos, grupos compartidos entre entrenamiento y test (26), sesgo de la web. Lo siguiente sería usar datos oficiales y más historial de empresas.
+
+## 10. Ampliación
+`04_Verificacion_Fuentes.ipynb` repite las comprobaciones con código. `05_Analisis_Adicional.ipynb` estudia la evolución, la ley de 2014, las empresas, la robustez y el Banco Mundial. Conclusión: la ley no muestra un cambio claro con estos datos, y ninguna fuente extra mejora el modelo.

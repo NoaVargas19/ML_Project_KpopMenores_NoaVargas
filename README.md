@@ -9,12 +9,16 @@ En el K-pop muchos artistas debutan siendo adolescentes. Una ONG, un regulador o
 
 **Pregunta:** con lo que se sabe de un debut, ¿qué idols tienen más opciones de ser menores?
 
+**Marco legal (según prensa):** desde 2014, los menores de 15 años tienen un máximo de 35 horas semanales y no pueden trabajar de 22:00 a 6:00. Desde agosto de 2025 las agencias deben nombrar un responsable de protección de jóvenes. Un estudio de 2026 con 16 exaprendices halló 15,9 años de media al empezar (muestra pequeña). Enlaces en [docs/fuentes.md](docs/fuentes.md).
+
 ## Datos y fuentes
 | Fuente | Uso |
 |---|---|
 | [kdapi](https://github.com/castdrian/kdapi), recopilado de kpopping.com | Datos del proyecto: 10.754 idols y 3.107 grupos (1/11/2026) |
 | [kpopnet.json](https://www.npmjs.com/package/kpopnet.json) | Solo verificación |
 | [Wikidata](https://www.wikidata.org) | Solo verificación |
+| [Banco Mundial](https://data.worldbank.org/country/korea-rep) | Prueba de variables extra |
+| Prensa, ley y artículos académicos | Contexto |
 
 **Verificación**
 - Los archivos coinciden con GitHub byte a byte y con el texto de las fichas en 4.758 idols.
@@ -97,6 +101,13 @@ El final es **XGBoost** (umbral 0.51). Random forest queda casi igual. SVM no po
 
 ![Importancia](docs/img/importancia.png)
 
+### Análisis adicional
+- **Evolución:** de 33,0% de menores (1995-1999, 103 idols) a 17,8% (2010-2014); después, entre 17,7% y 21,0%.
+- **Ley de 2014:** 18,1% antes y 20,1% después, con intervalos solapados. La edad de debut no cambia de forma clara (Mann-Whitney, p = 0,096).
+- **Robustez:** quitar el historial de la empresa baja el AUC de validación de 0,680 a 0,643. El año no aporta.
+- **Grupos ya vistos:** sin ellos (908 idols del test), el AUC del modelo final pasa de 0,662 a 0,659.
+- **Banco Mundial:** con sus indicadores el AUC de validación baja de 0,680 a 0,668, así que no se usan.
+
 ### No supervisado
 KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo probado. Un grupo de 160 idols tiene un 47,5% de menores. PCA con dos componentes explica el 29,1%.
 
@@ -113,7 +124,7 @@ KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo proba
 
 ## Estructura
 - `data`: crudos, procesados, train y test.
-- `notebooks`: fuentes, limpieza y EDA, entrenamiento y evaluación.
+- `notebooks`: fuentes, limpieza y EDA, entrenamiento y evaluación, verificación de fuentes y análisis adicional.
 - `src`: código. `models`: modelos. `app_streamlit`: demo. `docs`: memoria, fuentes, imágenes y presentaciones.
 
 ## Ejecutar
