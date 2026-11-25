@@ -1,19 +1,54 @@
 # Memoria
 
-## Objetivo
-Predecir si un idol debuta con menos de 18 años para priorizar revisiones. No mide explotación.
+## 1. Problema y objetivo
+Predecir si un idol debuta con menos de 18 años para priorizar revisiones de quienes protegen a menores. Es clasificación binaria desbalanceada (20,2% de menores). No mide explotación.
 
-## Datos
-Ver [fuentes](fuentes.md). De 10.754 idols quedan 4.821 con nacimiento y debut válidos, edad entre 8 y 40, y debut que no sea 1 de enero (fecha imprecisa).
+## 2. Datos
+Fuentes y verificación en [fuentes.md](fuentes.md). De 10.754 idols quedan 4.821.
 
-## Variables
-Sexo, tipo de grupo, país, año y mes de debut, tamaño del grupo, años desde el debut del grupo, sin grupo, empresa conocida, debuts previos de la empresa y proporción de menores en ellos. Las empresas y grupos posteriores al año de debut se descartan. Para modelar se usan debuts desde 1992.
+## 3. Decisiones
+- **Fuga de información:** no se usan edad, fecha de nacimiento, visitas, premios ni actividad posterior. El historial de empresa solo mira atrás.
+- **Corte temporal:** se entrena con debuts antiguos y se prueba con los recientes, que es como se usaría.
+- **Fechas del 1 de enero:** se descartan porque suelen indicar que solo se conoce el año.
+- **Métrica:** AUC para elegir el modelo, porque con clases desbalanceadas la accuracy engaña. Balanced accuracy para elegir el umbral.
 
-## Modelos
-Siete supervisados con Pipeline y GridSearchCV, y KMeans con PCA. Final: XGBoost, por AUC en validación.
+## 4. Modelos
+Logística, árbol, random forest, gradient boosting, XGBoost, KNN y SVM, con Pipeline y GridSearchCV. Final: XGBoost, por AUC en validación (0.680). Random forest, 0.678: diferencia pequeña.
 
-## Resultado en test (960 debuts)
-AUC 0,662 (IC 95%: 0,619 a 0,703), balanced accuracy 0,624, recall de menores 0,67 y precisión 0,28.
+| Modelo | AUC validación cruzada | AUC entrenamiento | AUC validación |
+|---|---|---|---|
+| xgboost | 0.617 | 0.661 | 0.680 |
+| random_forest | 0.616 | 0.731 | 0.678 |
+| gradient_boosting | 0.628 | 0.680 | 0.650 |
+| svm | 0.632 | 0.670 | 0.641 |
+| arbol | 0.601 | 0.652 | 0.635 |
+| logistica | 0.635 | 0.635 | 0.630 |
+| knn | 0.621 | 0.697 | 0.622 |
 
-## Limitaciones
-Fechas con errores, valores desconocidos, idols de un mismo grupo no independientes y posible sesgo de la web. `tamano_grupo` usa el historial completo del grupo, aunque el modelo final no la selecciona. El intervalo bootstrap trata a los idols como independientes.
+En validación cruzada los modelos quedan entre 0.601 y 0.635, muy parecidos. Ninguno destaca con claridad, así que la poca señal está en los datos.
+
+## 5. Resultado en test (960 debuts)
+AUC 0.662 (IC 95%: 0.619 a 0.703), balanced accuracy 0.624, recall de menores 0,67 y precisión 0,28. Revisando el 20% con más puntuación, el 34,4% son menores frente al 19,8% de media.
+
+## 6. Interpretación
+| Variable | Importancia |
+|---|---|
+| pais_Japon | 0.231 |
+| empresa_tasa_menores_previa | 0.211 |
+| sexo_hombre | 0.165 |
+| empresa_conocida | 0.136 |
+| pais_Corea del Sur | 0.116 |
+| tipo_grupo_femenino | 0.093 |
+| empresa_debuts_previos | 0.048 |
+| sexo_mujer | 0.000 |
+
+Importancia no significa causa.
+
+## 7. No supervisado
+KMeans con 7 grupos (silueta 0,329, el máximo probado) y PCA con el 29,1% de varianza en dos componentes.
+
+## 8. Uso y negocio
+La app ordena los casos y avisa. Una persona revisa siempre. No se calcula ROI por falta de costes reales.
+
+## 9. Limitaciones y siguientes pasos
+Fechas con errores, vacíos, grupos compartidos entre entrenamiento y test (26), sesgo de la web. Lo siguiente sería usar datos oficiales y más historial de empresas.

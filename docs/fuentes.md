@@ -17,3 +17,17 @@
 - kpopping.com bloquea el acceso automático, así que no se ha podido contrastar directamente. Se puede revisar a mano abriendo el `profileUrl` de `data/raw/idols.json`.
 - kpopnet y kdapi podrían compartir datos de origen. Las condiciones de kpopping.com deben consultarse antes de publicar.
 - Hay discrepancias reales de fechas y no se ha corregido ninguna.
+
+## Cómo se obtuvieron
+1. Descarga directa de los tres JSON desde GitHub (rama principal) el 24/11/2026.
+2. `src/data_processing.py` convierte los JSON en tabla y une idols y grupos por identificador.
+3. Limpieza: de 10.754 a 4.872 con las dos fechas, 4.835 sin debut el 1 de enero y 4.821 con edad entre 8 y 40.
+
+| Campo original | Variable del proyecto |
+|---|---|
+| `physicalInfo.birthDate` | nacimiento |
+| `careerInfo.debutDate` | debut |
+| etiqueta "Idols born in ..." | pais |
+| `company.history` (primera, hasta el año de debut) | empresa |
+| `groups` (primero, hasta el año de debut) | grupo |
+| `groups.json` | tipo y tamaño del grupo, debut del grupo |
