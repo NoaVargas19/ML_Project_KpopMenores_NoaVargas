@@ -16,7 +16,7 @@ with open(RAIZ / "models" / "config.pkl", "rb") as f:
 datos = pd.read_csv(RAIZ / "data" / "processed" / "idols.csv", parse_dates=["debut"])
 
 st.title("Prioridad de revisión de debuts en el K-pop")
-st.write("Estima si un debut se parece a los de idols menores de 18 años. No detecta explotación.")
+st.write("Estima si un debut se parece a los de idols menores de 18 años.")
 
 sexo = st.selectbox("Sexo", ["mujer", "hombre"])
 tipo = st.selectbox("Tipo de grupo", ["femenino", "masculino", "mixto", "sin_grupo"])

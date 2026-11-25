@@ -1,7 +1,7 @@
 # Memoria
 
 ## 1. Problema y objetivo
-Predecir si un idol debuta con menos de 18 años para priorizar revisiones de quienes protegen a menores. Es clasificación binaria desbalanceada (20,2% de menores). No mide explotación.
+Predecir si un idol debuta con menos de 18 años para priorizar revisiones de quienes protegen a menores. Es clasificación binaria desbalanceada (20,2% de menores).
 
 ## 2. Datos
 Fuentes y verificación en [fuentes.md](fuentes.md). De 10.754 idols quedan 4.821.

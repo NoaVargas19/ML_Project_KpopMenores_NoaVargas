@@ -2,8 +2,6 @@
 
 Proyecto de Machine Learning de Noa Vargas (The Bridge). Predice si un idol debuta con menos de 18 años para ayudar a decidir **qué debuts revisar primero**.
 
-> El proyecto mide la edad de debut. No mide explotación ni sirve para juzgar a una persona o empresa.
-
 ## Contexto
 En el K-pop muchos artistas debutan siendo adolescentes. Una ONG, un regulador o el equipo de protección de una agencia no puede revisar todos los debuts. El modelo los ordena para aprovechar mejor un tiempo limitado.
 
@@ -128,7 +126,7 @@ KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo proba
 
 ## Estructura
 - `data`: crudos, procesados, train y test.
-- `notebooks`: fuentes, limpieza y EDA, entrenamiento y evaluación, verificación de fuentes, análisis adicional y países.
+- `notebooks`: fuentes, limpieza y EDA, entrenamiento y evaluación, verificación de fuentes, análisis adicional, países y modelos guardados.
 - `src`: código. `models`: modelos. `app_streamlit`: demo. `docs`: memoria, fuentes, imágenes y presentaciones.
 
 ## Ejecutar
