@@ -125,8 +125,8 @@ KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo proba
 - Las tasas cambian con el tiempo y no se conoce la situación de cada persona.
 
 ## Presentaciones
-- Datos y modelo: [Google Slides](https://docs.google.com/presentation/d/1y1IVsQtWRqkjagfwt70g3XPe0AYDPCoRLbwWVzzyVVI/edit) · [PDF](docs/ds.pdf)
-- Negocio: [Google Slides](https://docs.google.com/presentation/d/1H-9RhIeoq8HcbTQ2RuXo5qOATuIPJsnod9XUOj5LnwM/edit) · [PDF](docs/negocio.pdf)
+- Datos y modelo: [Google Slides](https://docs.google.com/presentation/d/10Mi-mNw_beNjIIrGl5qgNjehGvIRtQ1rNFXvi3wecBk/edit) · [PDF](docs/ds.pdf)
+- Negocio: [Google Slides](https://docs.google.com/presentation/d/1q3qJQ4kZtA8O55MUHLpIYQUVZeEoIhQ7Fx8GMaQqve4/edit) · [PDF](docs/negocio.pdf)
 
 ## Estructura
 - `data`: crudos, procesados, train y test.
