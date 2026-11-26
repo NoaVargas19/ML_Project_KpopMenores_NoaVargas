@@ -53,6 +53,15 @@ Leídas el 25/11/2026. Son citas de contexto, no datos del modelo.
 | [An, Chairin (2025)](https://scholarworks.sookmyung.ac.kr/item/ea7475bc-b89a-4082-bf07-dadacd1936a3) | Artículo académico sobre la falta de protección laboral de los idols. DOI 10.1080/10632921.2025.2504979 |
 | [The Regulatory Review, 18/4/2026](https://www.theregreview.org/2026/04/18/seminar-k-pops-global-rise-tests-labor-protections/) | Resumen de estudios sobre protección laboral. |
 
+## Cómo y por qué se recluta a menores
+Releídas el 26/11/2026 para la diapositiva de contexto. Kyunghyang Shinmun y The Korea Times de 2025 se leyeron en traducciones al inglés.
+
+| Fuente | Qué aporta |
+|---|---|
+| The Korea Times, 1/12/2025 | Las agencias eligen aprendices por audiciones y los forman en canto, baile e idiomas. Jornada de 9 de la mañana a unas 10 de la noche en una gran agencia. Un trabajador del sector: pasados los 20, muchos se sienten demasiado mayores. Formar aprendices es una inversión cara. |
+| The Kyunghyang Shinmun, 30/9/2026 | 16 exaprendices: empezaron con 15,9 años de media; la más joven, con 12,2. Practicaban a diario de 10 de la mañana a 10 de la noche. |
+| The Korea Times, 22/10/2026 | El crítico Jung Duk-hyun: la carrera de un idol es corta y debutar joven da más tiempo. Corea no fija una edad mínima de debut. |
+
 El dato de Statista sobre edades de aprendices no se usa porque la página no se pudo leer. Las cifras de la ley provienen de prensa, no del texto legal.
 
 ## Países y doble origen
