@@ -69,3 +69,6 @@ El dato de Statista sobre edades de aprendices no se usa porque la página no se
 
 ## BTS como ejemplo
 Los miembros de BTS no tienen fechas en kdapi. Sus nacimientos (P569) y la fundación del grupo (P571, 13/6/2013) se descargaron de Wikidata el 27/11/2026 en `data/raw/verificacion/bts_wikidata.csv` y se usan en el notebook 02: 3 de 7 debutaron siendo menores (Jung Kook, V y Jimin). Que debutar joven ya no es tabú lo dice el crítico Jung Duk-hyun en The Korea Times (22/10/2026).
+
+## Mayoría de edad
+El proyecto usa 18 años, la edad que la Convención de la ONU sobre los Derechos del Niño toma como fin de la infancia. En Corea del Sur la mayoría de edad legal es 19 años según el Código Civil (consultado en Wikipedia, "Age of majority", 27/11/2026). En Japón es 18 desde 2022 y en China también 18; no es cierto que en la mayoría de Asia sea 21. Con un corte en 19 años, el 30,6% de los debuts desde 1992 serían de menores (notebook 05, Otras edades de corte).
