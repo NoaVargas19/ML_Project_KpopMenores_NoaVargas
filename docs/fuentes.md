@@ -66,3 +66,6 @@ El dato de Statista sobre edades de aprendices no se usa porque la página no se
 
 ## Países y doble origen
 `06_Paises_DobleOrigen.ipynb` usa el país de nacimiento y la descripción de las fichas de kdapi, y las nacionalidades (P27) de Wikidata, descargadas el 25/11/2026. De 602 idols emparejados (nombre, sexo y fecha), 19 tienen varias nacionalidades. Wikidata no distingue bien las antiguas de las actuales.
+
+## BTS como ejemplo
+Los miembros de BTS no tienen fechas en kdapi. Sus nacimientos (P569) y la fundación del grupo (P571, 13/6/2013) se descargaron de Wikidata el 27/11/2026 en `data/raw/verificacion/bts_wikidata.csv` y se usan en el notebook 02: 3 de 7 debutaron siendo menores (Jung Kook, V y Jimin). Que debutar joven ya no es tabú lo dice el crítico Jung Duk-hyun en The Korea Times (22/10/2026).
