@@ -94,8 +94,9 @@ html, body, [class*="st-"], .stMarkdown, button, input { font-family: 'Plus Jaka
 .stat .t { font-size: .85rem; color: #6B5A70; line-height: 1.35; margin-top: .15rem; }
 .note { font-size: .82rem; color: #8A7790; margin-top: 1rem; line-height: 1.45; }
 .section-title { font-size: 1.15rem; font-weight: 800; color: #1F1630; margin: 0 0 .9rem; }
-.bars .row { display: grid; grid-template-columns: 210px 1fr 54px; align-items: center; gap: .8rem; margin: .55rem 0; }
-.bars .name { font-size: .9rem; color: #3D2F45; text-align: right; }
+.bars .row { display: grid; grid-template-columns: 1fr 56px; align-items: center; column-gap: .8rem;
+  row-gap: .3rem; margin: .8rem 0; }
+.bars .name { grid-column: 1 / -1; font-size: .9rem; color: #3D2F45; }
 .bars .track { background: #F4ECEF; border-radius: 999px; height: 12px; overflow: hidden; }
 .bars .bar { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #FFB3C1, #FF1A44); }
 .bars .bar.gris { background: #C9C2D6; }
@@ -108,7 +109,7 @@ html, body, [class*="st-"], .stMarkdown, button, input { font-family: 'Plus Jaka
   border-top: 1px solid #F1DDE3; }
 div[data-testid="stTabs"] button p { font-size: 1rem; font-weight: 600; }
 @media (max-width: 800px) { .kpis { grid-template-columns: 1fr 1fr; } .hero h1 { font-size: 1.9rem; }
-  .bars .row { grid-template-columns: 130px 1fr 48px; } }
+}
 </style>
 """)
 
@@ -129,9 +130,8 @@ with tab_eval:
     with izq:
         with st.container(border=True):
             st.html('<div class="section-title">Datos del debut</div>')
-            c1, c2 = st.columns(2)
-            sexo = c1.radio("Sexo", ["mujer", "hombre"], format_func=str.capitalize, horizontal=True)
-            tipo = c2.selectbox("Tipo de grupo", list(TIPOS), format_func=TIPOS.get)
+            sexo = st.radio("Sexo", ["mujer", "hombre"], format_func=str.capitalize, horizontal=True)
+            tipo = st.selectbox("Tipo de grupo", list(TIPOS), format_func=TIPOS.get)
             pais = st.selectbox("País de nacimiento", list(PAISES), format_func=PAISES.get)
             empresas = datos["empresa"].value_counts()
             empresa = st.selectbox("Empresa", ["Desconocida"] + list(empresas[empresas >= 5].index),
