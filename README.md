@@ -2,6 +2,8 @@
 
 Proyecto de Machine Learning de Noa Vargas (The Bridge). Predice si un idol debuta con menos de 18 años para ayudar a decidir **qué debuts revisar primero**.
 
+**Demo en vivo:** [kpop-menores-noavargas.streamlit.app](https://kpop-menores-noavargas.streamlit.app)
+
 ## Contexto
 En el K-pop muchos artistas debutan siendo adolescentes. Una ONG, un regulador o el equipo de protección de una agencia no puede revisar todos los debuts. El modelo los ordena para aprovechar mejor un tiempo limitado.
 
