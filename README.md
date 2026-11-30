@@ -136,7 +136,7 @@ KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo proba
 ## Ejecutar
 ```
 python -m venv .venv
-.venv\Scripts\python -m pip install -r app_streamlit/requirements.txt
+.venv\Scripts\python -m pip install -r requirements.txt
 .venv\Scripts\python src/data_processing.py
 .venv\Scripts\python src/training.py
 .venv\Scripts\python src/evaluation.py

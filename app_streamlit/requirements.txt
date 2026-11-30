@@ -1,12 +1,6 @@
-scikit-learn
-scipy
-pandas
-matplotlib
-seaborn
-xgboost
-imbalanced-learn
-streamlit
-ipykernel
-nbformat
-nbconvert
-python-pptx
+# Solo lo que necesita la app. Mismas versiones con las que se guardaron los modelos.
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+streamlit==1.67.0
