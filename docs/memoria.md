@@ -1,7 +1,7 @@
 # Memoria
 
 ## 1. Problema y objetivo
-Predecir si un idol debuta con menos de 18 años para priorizar revisiones de quienes protegen a menores. Es clasificación binaria desbalanceada (20,2% de menores).
+Predecir si un idol debuta con menos de 18 años (la edad de la Convención de la ONU; en Corea la mayoría de edad legal es 19) para priorizar revisiones de quienes protegen a menores. Es clasificación binaria desbalanceada (20,2% de menores).
 
 ## 2. Datos
 Fuentes y verificación en [fuentes.md](fuentes.md). De 10.754 idols quedan 4.821.
@@ -13,7 +13,7 @@ Fuentes y verificación en [fuentes.md](fuentes.md). De 10.754 idols quedan 4.82
 - **Métrica:** AUC para elegir el modelo, porque con clases desbalanceadas la accuracy engaña. Balanced accuracy para elegir el umbral.
 
 ## 4. Modelos
-Logística, árbol, random forest, gradient boosting, XGBoost, KNN y SVM, con Pipeline y GridSearchCV. Final: XGBoost, por AUC en validación (0.680). Random forest, 0.678: diferencia pequeña.
+Logística, árbol, random forest, gradient boosting, XGBoost, KNN y SVM, con Pipeline y GridSearchCV. Final: XGBoost, por AUC en validación (0,680), con umbral 0,51. Random forest queda en 0,678: la diferencia es pequeña. SVM no podía ser el final porque no da probabilidades.
 
 | Modelo | AUC validación cruzada | AUC entrenamiento | AUC validación |
 |---|---|---|---|
@@ -25,10 +25,10 @@ Logística, árbol, random forest, gradient boosting, XGBoost, KNN y SVM, con Pi
 | logistica | 0.635 | 0.635 | 0.630 |
 | knn | 0.621 | 0.697 | 0.622 |
 
-En validación cruzada los modelos quedan entre 0.601 y 0.635, muy parecidos. Ninguno destaca con claridad, así que la poca señal está en los datos.
+En validación cruzada los modelos quedan entre 0,601 y 0,635, muy parecidos. Ninguno destaca con claridad, así que la poca señal está en los datos.
 
 ## 5. Resultado en test (960 debuts)
-AUC 0.662 (IC 95%: 0.619 a 0.703), balanced accuracy 0.624, recall de menores 0,67 y precisión 0,28. Revisando el 20% con más puntuación, el 34,4% son menores frente al 19,8% de media.
+AUC 0,662 (IC 95%: 0,619 a 0,703) y balanced accuracy 0,624. Encuentra 127 de los 190 menores (67%), el 28% de los avisos son menores y señala por error a 324 de 770 adultos (42%). Revisando el 20% con más puntuación, el 34,4% son menores frente al 19,8% de media.
 
 ## 6. Interpretación
 | Variable | Importancia |
@@ -45,13 +45,19 @@ AUC 0.662 (IC 95%: 0.619 a 0.703), balanced accuracy 0.624, recall de menores 0,
 Importancia no significa causa.
 
 ## 7. No supervisado
-KMeans con 7 grupos (silueta 0,329, el máximo probado) y PCA con el 29,1% de varianza en dos componentes.
+KMeans probó de 2 a 7 grupos. La mejor silueta es 0,329 con 7, el máximo probado. Un grupo de 160 idols tiene un 47,5% de menores. PCA explica el 29,1% de la varianza con dos componentes.
 
 ## 8. Uso y negocio
-La app ordena los casos y avisa. Una persona revisa siempre. No se calcula ROI por falta de costes reales.
+La app ordena los casos y avisa. Una persona revisa siempre. Con el modelo hacen falta 2,9 revisiones por cada menor encontrado, frente a 5,1 al azar (un 42% menos). No se calcula el ROI en dinero porque falta el coste real de una revisión.
+
+Demo: [kpop-menores-noavargas.streamlit.app](https://kpop-menores-noavargas.streamlit.app)
 
 ## 9. Limitaciones y siguientes pasos
 Fechas con errores, vacíos, grupos compartidos entre entrenamiento y test (26), sesgo de la web. Lo siguiente sería usar datos oficiales y más historial de empresas.
 
 ## 10. Ampliación
 `04_Verificacion_Fuentes.ipynb` repite las comprobaciones con código. `05_Analisis_Adicional.ipynb` estudia la evolución, la ley de 2014, las empresas, la robustez y el Banco Mundial. Conclusión: la ley no muestra un cambio claro con estos datos, y ninguna fuente extra mejora el modelo.
+
+## 11. Presentaciones
+- Negocio, la que se presenta (10 diapositivas): [negocio.pdf](negocio.pdf) · [negocio.pptx](negocio.pptx)
+- Datos y modelo, la técnica, de apoyo para las preguntas (12 diapositivas): [ds.pdf](ds.pdf) · [ds.pptx](ds.pptx)

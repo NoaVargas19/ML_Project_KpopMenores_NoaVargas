@@ -5,7 +5,8 @@
 | kdapi (licencia MIT del repositorio) | Datos del proyecto: `idols.json`, `groups.json`, `metadata.json` (versión del 1/11/2026) | https://github.com/castdrian/kdapi |
 | kpopping.com | Web de la que kdapi recopila los datos | https://kpopping.com |
 | kpopnet.json 2.0.5 (CC0) | Solo para verificar | https://www.npmjs.com/package/kpopnet.json |
-| Wikidata | Solo para verificar | https://www.wikidata.org |
+| Wikidata | Solo para verificar, y edades de BTS | https://www.wikidata.org |
+| Banco Mundial (población 0-14, paro juvenil, PIB, internet) | Prueba de variables extra; no mejora el modelo | https://data.worldbank.org/country/korea-rep |
 
 ## Tres comprobaciones
 1. **Integridad.** Los tres archivos coinciden byte a byte con GitHub (hash git). En 4.758 idols, la fecha de nacimiento y la de debut coinciden con el texto de la propia ficha, sin diferencias.
@@ -34,10 +35,6 @@
 
 ## Más comprobaciones
 El notebook `04_Verificacion_Fuentes.ipynb` repite las comprobaciones de las fichas, kpopnet y Wikidata con código, y añade una cuarta: el año de inicio de carrera de Wikidata coincide con el de debut en el 80,1% de 413 idols, y en el 86,2% con un año o menos de diferencia. El inicio de carrera puede ser anterior al debut oficial.
-
-| Fuente | Para qué | Enlace |
-|---|---|---|
-| Banco Mundial (población 0-14, paro juvenil, PIB, internet) | Prueba de variables extra | https://data.worldbank.org/country/korea-rep |
 
 ## Contexto (leyes, prensa y estudios)
 Leídas el 25/11/2026. Son citas de contexto, no datos del modelo.
